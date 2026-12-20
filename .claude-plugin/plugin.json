@@ -1,6 +1,6 @@
 {
   "name": "serpiff",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Use serpiff, a local code review tool, from Claude Code sessions.",
   "author": { "name": "serpiff", "url": "https://serpiff.com" },
   "license": "MIT",

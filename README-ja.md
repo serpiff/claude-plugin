@@ -58,7 +58,7 @@ modは自分では通信せず、何も取ってこず、外へ何も送りま�
 Claude Codeのターミナルのセッションで、次を実行します。
 
 ```
-/plugin install serpiff --marketplace serpiff/serpiff
+/plugin install serpiff --marketplace serpiff/claude-plugin
 ```
 
 marketplaceを追加するか聞かれたら`y`と答え、範囲を選びます（既定はuserです）。

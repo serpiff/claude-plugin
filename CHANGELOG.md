@@ -4,7 +4,11 @@ User-facing changes to the serpiff Claude Code mod, listed by version. The forma
 
 English | [日本語](CHANGELOG-ja.md)
 
-Earlier versions (0.2.0 and 0.3.0) were distributed from serpiff/serpiff. When distribution moved to serpiff/claude-plugin, the numbering started again from 0.1.0.
+## [0.1.1] - 2026-12-20
+
+### Changed
+
+- The install command is now `/plugin install serpiff --marketplace serpiff/claude-plugin`. The marketplace now lives in serpiff/claude-plugin, so the mod can be installed and updated without waiting for a serpiff release
 
 ## [0.1.0] - 2026-12-20
 

@@ -121,7 +121,7 @@ The terminal (CLI) and the Code sessions of Claude Desktop. Other places, such a
 In a Claude Code terminal session, run:
 
 ```
-/plugin install serpiff --marketplace serpiff/serpiff
+/plugin install serpiff --marketplace serpiff/claude-plugin
 ```
 
 Answer `y` when asked whether to add the marketplace, then choose a scope (the default is user).
